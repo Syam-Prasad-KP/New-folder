@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#h1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: rgb(51, 51, 51);
+    color: white;
+}
+
+#h1 nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+#h1 nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+}
+body{
+    background-color: rgb(197, 190, 190);
+    font-family: "Audiowide", sans-serif;
+}
+
+#About {
+    padding: 4rem 4rem;
+    gap: 2rem;
+}
+
+#About img {
+     width: 150px;
+     max-width: 100%;
+}
+
+#Projects header{
+    margin-left: 4rem;
+}
+
+
+#Projects ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 2rem 4rem;
+    list-style: none;
+}
+
+#Projects li {
+    background-color: wheat;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+#Contact header{
+    margin: 0rem 4rem 1rem 4rem;
+}
+
+#Contact form{
+    margin-left: 5rem;
+}
+
+footer{
+   text-align: center;
+    padding: 1rem 2rem;
+    background-color: rgb(51, 51, 51);
+    color: white;
+}
